@@ -1,0 +1,12 @@
+/* Hide scrollbar for category tabs */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Print styles */
+@media print {
+  body { background-color: white; }
+}
+
+body {
+  background-color: #fcfaf7;
+}

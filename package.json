@@ -1,0 +1,33 @@
+{
+  "name": "tsv-pos-system",
+  "version": "3.0.4",
+  "description": "POS System for The Stationery Village",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "author": "TSV",
+  "license": "MIT",
+  "build": {
+    "appId": "com.tsv.pos",
+    "productName": "TSV POS System",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}
